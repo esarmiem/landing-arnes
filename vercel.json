@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "name": "magia-interna-arnes",
+  "builds": [
+    {
+      "src": "magia-interna-arnes-landing.html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/magia-interna-arnes-landing.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/magia-interna-arnes-landing.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

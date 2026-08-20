@@ -1,0 +1,23 @@
+{
+  "name": "magia-interna-arnes",
+  "version": "1.0.0",
+  "description": "Landing page para Arnés Ritual - Magia Interna",
+  "main": "magia-interna-arnes-landing.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Build completado - sitio estático'",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "landing-page",
+    "arnes",
+    "ritual",
+    "magia-interna",
+    "marketing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
